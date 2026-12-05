@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeGuard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🛡️ CodeGuard</h1>
+            <p>Ferramenta de Apoio à Revisão de Código Seguro</p>
+        </header>
+
+        <section class="card">
+
+            <h2>Analisar Código</h2>
+
+            <label>Selecione um arquivo:</label>
+            <input type="file" id="fileInput">
+
+            <label>Ou cole seu código:</label>
+            <textarea
+                id="codeInput"
+                placeholder="Cole aqui o código que deseja analisar..."
+            ></textarea>
+
+            <button id="analyzeBtn">
+                Analisar Código
+            </button>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Resultado da Análise</h2>
+
+            <div id="results">
+
+                <div class="empty-state">
+                    Nenhuma análise executada.
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
