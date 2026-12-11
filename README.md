@@ -83,7 +83,6 @@ cibertp/
 │   ├── analyzer.py         # Motor de análise e regras baseadas em Regex
 │   └── requirements.txt    # Dependências Python do backend
 ├── docs/
-│   ├── Relatorio.docx      # Relatório técnico e acadêmico do projeto
-│   ├── Apresentacao.pptx   # Slides de apresentação da solução
+│   ├── Relatorio.md        # Relatório técnico e acadêmico do projeto
 │   └── Casos_Teste.md      # Casos de teste e validação das regras
 └── README.md               # Documentação principal do repositório
