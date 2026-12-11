@@ -186,5 +186,5 @@ Por se tratar de uma ferramenta educacional e de triagem inicial, o **CodeGuard*
 ## Equipe
 
 - **William** — Desenvolvimento Frontend
-- **Integrante 2** — Desenvolvimento Backend (API Flask e Motor de Regras)
-- **Airton** — Engenharia de Regras de Segurança e Documentação
+- **Íris** — Desenvolvimento Backend (API Flask e Motor de Regras)
+- **Airton Nascimento da Silveira Filho (22351218)** — Engenharia de Regras de Segurança e Documentação
