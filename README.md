@@ -185,6 +185,6 @@ Por se tratar de uma ferramenta educacional e de triagem inicial, o **CodeGuard*
 
 ## Equipe
 
-- **William** — Desenvolvimento Frontend
+- **William Jeremias Vasconcelos Souza (22351933)** — Desenvolvimento Frontend
 - **Íris** — Desenvolvimento Backend (API Flask e Motor de Regras)
 - **Airton Nascimento da Silveira Filho (22351218)** — Engenharia de Regras de Segurança e Documentação
